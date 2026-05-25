@@ -1,0 +1,114 @@
+{
+  "configVersion": 1,
+  "timestamp": 1779702905932,
+  "index": "/api_musica/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/api_musica/chunk-IXP6NC3W.js",
+        "/api_musica/chunk-RIROZZHP.js",
+        "/api_musica/favicon.ico",
+        "/api_musica/index.html",
+        "/api_musica/main-4BIXZ5LA.js",
+        "/api_musica/manifest.webmanifest",
+        "/api_musica/polyfills-5CFQRCPP.js",
+        "/api_musica/styles-RSBWMRKU.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/api_musica/icons/icon-128x128.png",
+        "/api_musica/icons/icon-144x144.png",
+        "/api_musica/icons/icon-152x152.png",
+        "/api_musica/icons/icon-192x192.png",
+        "/api_musica/icons/icon-384x384.png",
+        "/api_musica/icons/icon-512x512.png",
+        "/api_musica/icons/icon-72x72.png",
+        "/api_musica/icons/icon-96x96.png"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "deezer-api",
+      "patterns": [
+        "\\/api\\/deezer\\/.*",
+        "https:\\/\\/api\\.deezer\\.com\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 80,
+      "maxAge": 604800000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    },
+    {
+      "name": "deezer-covers",
+      "patterns": [
+        "https:\\/\\/cdn-images\\.dzcdn\\.net\\/.*",
+        "https:\\/\\/e-cdns-images\\.dzcdn\\.net\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 200,
+      "maxAge": 2592000000,
+      "timeoutMs": 5000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/api_musica/chunk-IXP6NC3W.js": "e8cd91b160a83e604e42b59127e08c973a34df22",
+    "/api_musica/chunk-RIROZZHP.js": "8c3de73b3729faeb92d8e83f5dcb5758deb8986d",
+    "/api_musica/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/api_musica/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/api_musica/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/api_musica/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/api_musica/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/api_musica/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/api_musica/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/api_musica/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/api_musica/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/api_musica/index.html": "b19de50565f0b4f0df7b5f9aa18392c4bbcbe0a1",
+    "/api_musica/main-4BIXZ5LA.js": "0a694978330814833c2cb9df146855de7a682e00",
+    "/api_musica/manifest.webmanifest": "5b80a56c9d1edf16f1765c75d69261fa32c89dbc",
+    "/api_musica/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/api_musica/styles-RSBWMRKU.css": "099989f67edd74742d2500c158a595d3fc37b477"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
