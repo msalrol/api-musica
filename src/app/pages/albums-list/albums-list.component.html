@@ -1,0 +1,72 @@
+<div class="list-layout">
+  <aside class="sidebar">
+    <h2>API Música</h2>
+    <p class="subtitle">Explora álbumes con Deezer</p>
+
+    <form class="search-form" (ngSubmit)="onSearch()">
+      <input
+        type="search"
+        placeholder="Buscar álbumes..."
+        [ngModel]="searchTerm()"
+        (ngModelChange)="searchTerm.set($event)"
+        name="search"
+      />
+      <button mat-stroked-button type="submit">Buscar</button>
+    </form>
+
+    <div class="filters">
+      <h3>Filtros por género</h3>
+      <div class="genre-chips">
+        @for (g of genres; track g.id) {
+          <button mat-stroked-button type="button" (click)="filterByGenre(g.id)">
+            {{ g.label }}
+          </button>
+        }
+      </div>
+      <button mat-button type="button" (click)="sortRandom()">Aleatorizar</button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="list-header">
+      <h1>Álbumes</h1>
+      <mat-button-toggle-group
+        [value]="viewMode()"
+        (change)="setViewMode($event.value)"
+        aria-label="Modo de vista"
+      >
+        <mat-button-toggle value="cards">
+          <mat-icon>grid_view</mat-icon> Cards
+        </mat-button-toggle>
+        <mat-button-toggle value="table">
+          <mat-icon>table_rows</mat-icon> Tabla
+        </mat-button-toggle>
+      </mat-button-toggle-group>
+    </header>
+
+    @if (loading()) {
+      <div class="spinner-wrap">
+        <mat-spinner diameter="48"></mat-spinner>
+        <p>Cargando álbumes...</p>
+      </div>
+    } @else if (albums().length === 0) {
+      <p class="empty">No se encontraron álbumes.</p>
+    } @else {
+      <div @listAnimation class="list-animated">
+        @if (viewMode() === 'cards') {
+          <div class="cards-grid">
+            @for (album of albums(); track album.id) {
+              <div class="anim-item">
+                <app-album-card [album]="album" />
+              </div>
+            }
+          </div>
+        } @else {
+          <div class="anim-item">
+            <app-album-grid [albums]="albums()" />
+          </div>
+        }
+      </div>
+    }
+  </main>
+</div>

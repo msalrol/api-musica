@@ -1,0 +1,12 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 1.25rem;
+  position: relative;
+}
+
+.theme-toggle {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 100;
+}

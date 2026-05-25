@@ -1,0 +1,95 @@
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+
+  h1 {
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 1.75rem;
+  }
+}
+
+.detail-hero {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  .cover {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  .artist {
+    font-size: 1.25rem;
+    text-transform: uppercase;
+  }
+}
+
+.detail-expanded {
+  margin-bottom: 2rem;
+
+  mat-expansion-panel,
+  mat-tab-group {
+    margin-bottom: 1rem;
+  }
+}
+
+.tab-content {
+  padding: 1rem 0;
+}
+
+.tracklist p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.metadata-tree {
+  padding: 1rem 0;
+}
+
+.metrics {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  max-width: 480px;
+
+  .metric label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    opacity: 0.8;
+  }
+}
+
+.related {
+  margin-top: 3rem;
+
+  h2 {
+    text-transform: uppercase;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.spinner-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 4rem;
+}
+
+@media (max-width: 768px) {
+  .detail-hero {
+    grid-template-columns: 1fr;
+  }
+}

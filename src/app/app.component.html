@@ -1,0 +1,6 @@
+<div class="app-shell" [class.dark-theme]="darkMode()">
+  <button class="theme-toggle" mat-icon-button (click)="toggleTheme()" aria-label="Cambiar tema">
+    <mat-icon>{{ darkMode() ? 'dark_mode' : 'light_mode' }}</mat-icon>
+  </button>
+  <router-outlet />
+</div>

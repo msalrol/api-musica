@@ -1,0 +1,44 @@
+.album-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  height: 100%;
+}
+
+.album-card {
+  height: 100%;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  color: #111111;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  img {
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  h3 {
+    margin: 0.5rem 0 0.25rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0;
+    opacity: 0.85;
+    font-size: 0.9rem;
+  }
+
+  .genre-tag {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-size: 0.75rem;
+    opacity: 0.7;
+  }
+}

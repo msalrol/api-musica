@@ -1,0 +1,14 @@
+<a [routerLink]="['/album', album().id]" class="album-card-link">
+  <mat-card class="album-card" appearance="outlined">
+    <img
+      mat-card-image
+      [src]="album().cover_xl"
+      [alt]="album().title"
+      loading="lazy"
+    />
+    <mat-card-content>
+      <h3>{{ album().title }}</h3>
+      <p>{{ album().artist?.name }}</p>
+    </mat-card-content>
+  </mat-card>
+</a>
